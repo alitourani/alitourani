@@ -20,11 +20,12 @@
 
 ### ⭐ Featured Projects
 
-- **🤖 Robotics & Perception:** [vS-Graphs](https://github.com/snt-arg/visual_sgraphs) | [SA-Engine](https://github.com/alitourani/sa-engine) | [iMarker Detection](https://github.com/snt-arg/iMarker_detector_standalone) | [Robot-Suite](https://github.com/snt-arg/robot_suite) | [Scene Segment ROS](https://github.com/snt-arg/scene_segment_ros)
+- **🤖 Robotics & Computer Vision:** [vS-Graphs](https://github.com/snt-arg/visual_sgraphs) | [SA-Engine](https://github.com/alitourani/sa-engine) | [iMarker System](https://github.com/snt-arg/iMarker_detector_standalone) | [Robot-Suite](https://github.com/snt-arg/robot_suite) | [Scene Segment ROS](https://github.com/snt-arg/scene_segment_ros)
 - **🧠 Generative AI & LLMs:** [Sentra](https://github.com/snt-arg/sentra) | [RAG-VisualRec](https://github.com/RecSys-lab/RAG-VisualRec) | [Omni-RAG](https://github.com/alitourani/Omni-RAG) | [MM-Graph-RAG](https://github.com/alitourani/mm-graph-rag)
-- **👁️ Computer Vision:** [Vision Paper Hub](https://github.com/alitourani/vision-paper-hub) | [License Plate Detection](https://github.com/alitourani/yolo-license-plate-detection) | [Vehicle Detection](https://github.com/alitourani/deep-learning-vehicle-detection) | [Vehicle Speed Measurement](https://github.com/alitourani/vehicle-speed-measurement)
+- **👁️ Smart Mobility & Transport:** [ITS Package](https://github.com/alitourani/its-package) | [ALPR](https://github.com/alitourani/yolo-license-plate-detection) | [Vehicle Detection](https://github.com/alitourani/deep-learning-vehicle-detection) | [Speed Measurement](https://github.com/alitourani/vehicle-speed-measurement)
+- **🔍 Information Retrieval & RecSys:** [Popcorn Framework](https://github.com/RecSys-lab/Popcorn) | [CAPRI](https://github.com/CapriRecSys/CAPRI)
 - **🗂️ Datasets:** [VLM-Thumbnails](https://huggingface.co/datasets/alitourani/movielens-25m-thumb) | [Popcorn](https://recsys-lab.github.io/popcorn_dataset/) | [Iranis](https://github.com/alitourani/Iranis-dataset) | [SMapper-Light](https://huggingface.co/datasets/snt-arg/smapper-light)
-- **🔍 Information Retrieval & RecSys** [Popcorn Framework](https://github.com/RecSys-lab/Popcorn) | [CAPRI](https://github.com/CapriRecSys/CAPRI)
+- **🪣 Miscellaneous:** [Vision Paper Hub](https://github.com/alitourani/vision-paper-hub)
 
 ### 📌 Where to Find Me
 
